@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class leapr {
+public class movezeros {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -37,5 +37,5 @@ public class leapr {
         }
 
         sc.close();
-    }
+    }}
 
